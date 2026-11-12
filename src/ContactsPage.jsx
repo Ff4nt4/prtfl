@@ -50,22 +50,23 @@ EDUCATION
 2016 - 2021 Bachelor  in Visual Art,  Accademia di Belle Arti di Brera, Milan
 
 SOLO EXHIBITIONS
+2026 Glissade, mudaC, Carrara
 2026 Culvert, riss(e), Varese
 2026 Collyrium, Bacheca, Firenze
 2023 Black’n’yellow Black’n’yellow, AnonimaKunsthalle, Varese
 
 SELECTED GROUP EXHIBITIONS
+Upcoming: 21.01.2027 at Centro Pecci
 2026 Magnolia, San Carpoforo, Milan
-2025
-- Ventaglio, Clima Gallery, Milan
-- Mostrina, Palazzo Bronzo, Genoa
-- Incandescenze e maree, YAG Garage, Pescara
+2025 Ventaglio, Clima Gallery, Milan
+2025 Mostrina, Palazzo Bronzo, Genoa
+2025 Incandescenze e maree, YAG Garage, Pescara
 2024 I Re non toccano le porte, Casa Scaglioni, Castelponzone
 2022 Midsummer Night’s Dream, Notgalerie Skulpturenallee Seestadt, Vienna
 2021 Pick Clique, Como Contemporanea, Como
 
 RESIDENCIES
-2026 ongoing Supertoscana at Centro Pecci and MudaC, Prato, Carrara
+2026 ongoing Supertoscana between Centro Pecci and mudaC, Prato, Carrara
 2025 Talents! Nuovo Grand Tour at Fondation Fiminco, Paris
 2025 Culture Moves Europe with Fils Sous Filature, Paris
 2024 Sentieri Creativi at Roncobello with GAMeC, Bergamo
