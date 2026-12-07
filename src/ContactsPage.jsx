@@ -47,7 +47,7 @@ Lives and works between Bergamo and Milan
 
 EDUCATION
 2021 - 2023 Master in Visual Art, ÉCAL, Lausanne
-2016 - 2021 Bachelor  in Visual Art,  Accademia di Belle Arti di Brera, Milan
+2017 - 2021 Bachelor in Visual Art,  Accademia di Belle Arti di Brera, Milan
 
 SOLO EXHIBITIONS
 2026 Glissade, mudaC, Carrara
